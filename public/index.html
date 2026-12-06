@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>carwatch — авто с Дрома</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">🚗</span>
+        <div>
+          <h1>carwatch</h1>
+          <p>Дром · личный мониторинг</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="scan-status" class="scan-status"></span>
+        <button id="scan-btn" class="btn btn-primary">Сканировать</button>
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+
+    <main class="layout">
+      <aside class="filters" id="filters">
+        <div class="filter-head">
+          <h2>Фильтры</h2>
+          <div>
+            <button id="toggle-filters" class="link-btn only-mobile">свернуть</button>
+            <button id="reset" class="link-btn">сбросить</button>
+          </div>
+        </div>
+        <div class="filter-body" id="filter-body">
+
+        <label class="field">
+          <span>Модель</span>
+          <select id="f-model"><option value="">Все модели</option></select>
+        </label>
+
+        <label class="field">
+          <span>Регион</span>
+          <select id="f-region"><option value="">Все регионы</option></select>
+        </label>
+
+        <div class="field">
+          <span>Цена, ₽</span>
+          <div class="row">
+            <input id="f-min" type="number" inputmode="numeric" placeholder="от" value="500000" />
+            <input id="f-max" type="number" inputmode="numeric" placeholder="до" value="700000" />
+          </div>
+        </div>
+
+        <label class="field">
+          <span>Пробег до, км</span>
+          <input id="f-mileage" type="number" inputmode="numeric" placeholder="например 200000" />
+        </label>
+
+        <label class="field">
+          <span>Год от</span>
+          <input id="f-year" type="number" inputmode="numeric" placeholder="например 2010" />
+        </label>
+
+        <label class="check"><input id="f-red" type="checkbox" /> только красные 🔴</label>
+        <label class="check"><input id="f-private" type="checkbox" /> только частники</label>
+        <label class="check"><input id="f-starred" type="checkbox" /> только избранное ★</label>
+
+        <label class="field">
+          <span>Сортировка</span>
+          <select id="f-sort">
+            <option value="new">сначала новые</option>
+            <option value="price_asc">дешевле</option>
+            <option value="price_desc">дороже</option>
+            <option value="mileage_asc">меньше пробег</option>
+            <option value="year_desc">новее год</option>
+          </select>
+        </label>
+        </div>
+      </aside>
+
+      <section class="results">
+        <div class="results-head">
+          <input id="f-q" class="search" type="search" placeholder="Поиск по названию, городу, продавцу…" />
+          <span id="count" class="count"></span>
+        </div>
+        <div id="grid" class="grid"></div>
+        <div id="empty" class="empty" hidden>
+          <p>Ничего не найдено.</p>
+          <p class="muted">Попробуй снять фильтры или нажать «Сканировать».</p>
+        </div>
+        <button id="more" class="btn btn-ghost" hidden>Показать ещё</button>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

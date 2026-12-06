@@ -1,0 +1,86 @@
+{
+  "price": {
+    "min": 500000,
+    "max": 700000
+  },
+  "regions": [
+    {
+      "id": 52,
+      "name": "Нижегородская обл.",
+      "autoru": "nizhegorodskaya_oblast"
+    },
+    {
+      "id": 77,
+      "name": "Москва",
+      "autoru": "moskovskaya_oblast"
+    }
+  ],
+  "models": [
+    {
+      "brand": "opel",
+      "model": "astra",
+      "label": "Opel Astra",
+      "autoruMark": "OPEL",
+      "autoruModel": "ASTRA"
+    },
+    {
+      "brand": "mini",
+      "model": "hatch",
+      "label": "MINI Hatch",
+      "autoruMark": "MINI",
+      "autoruModel": "HATCH"
+    },
+    {
+      "brand": "fiat",
+      "model": "500",
+      "label": "Fiat 500",
+      "autoruMark": "FIAT",
+      "autoruModel": "500"
+    },
+    {
+      "brand": "audi",
+      "model": "tt",
+      "label": "Audi TT",
+      "autoruMark": "AUDI",
+      "autoruModel": "TT"
+    },
+    {
+      "brand": "volvo",
+      "model": "c30",
+      "label": "Volvo C30",
+      "autoruMark": "VOLVO",
+      "autoruModel": "C30"
+    },
+    {
+      "brand": "smart",
+      "model": "fortwo",
+      "label": "Smart Fortwo",
+      "autoruMark": "SMART",
+      "autoruModel": "FORTWO"
+    }
+  ],
+  "pages": 2,
+  "delayMs": 1300,
+  "intervalMinutes": 180,
+  "notify": {
+    "maxPerRun": 10,
+    "onlyRed": true,
+    "telegram": {
+      "token": "",
+      "chatId": ""
+    },
+    "batchSize": 5,
+    "minGapMinutes": 60
+  },
+  "schedule": {
+    "fromHour": 8,
+    "toHour": 21
+  },
+  "sources": [
+    "drom",
+    "autoru"
+  ],
+  "autoru": {
+    "photoFetchLimit": 80
+  }
+}

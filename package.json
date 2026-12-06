@@ -1,0 +1,16 @@
+{
+  "name": "carwatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Личный парсер объявлений с Drom: следит за моделями в бюджете и присылает новые",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "web": "node src/server.mjs",
+    "scan": "node src/cli.mjs scan",
+    "watch": "node src/cli.mjs watch",
+    "export": "node src/cli.mjs export"
+  }
+}
